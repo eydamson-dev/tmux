@@ -1,0 +1,6 @@
+# Ignore all plugins
+plugins/*
+
+# Optional: If you want to keep TPM itself in the repo as a submodule, 
+# you can exclude it from the ignore list:
+# !plugins/tpm/
